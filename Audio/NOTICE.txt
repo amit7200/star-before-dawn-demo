@@ -1,0 +1,32 @@
+The Star That Feared Morning - audio credits
+
+All music, effects and speech were rendered locally for this game. This
+folder contains finished audio, not models, voice samples or software.
+
+Music
+Original instrumental generated with ACE-Step 1.5 Turbo (ACE-Step team;
+Comfy-Org AIO checkpoint), then arranged as an 18-bar loop and mastered.
+https://huggingface.co/ACE-Step/Ace-Step1.5
+https://huggingface.co/Comfy-Org/ACE-Step-1.5
+
+Sound effects - Powered by Stability AI
+Stable Audio Open 1.0 by Stability AI, Comfy-Org checkpoint with T5-base.
+Generated takes were trimmed, filtered, retuned, layered and mastered.
+This Stability AI Model is licensed under the Stability AI Community
+License, Copyright © Stability AI Ltd. All Rights Reserved.
+https://huggingface.co/Comfy-Org/stable-audio-open-1.0/blob/main/LICENSE.md
+
+Hebrew speech
+Piper Hebrew - Noa (medium), speaker 0, by thewh1teagle, CC BY 4.0.
+https://huggingface.co/thewh1teagle/piper-he-noa
+https://creativecommons.org/licenses/by/4.0/
+Original script and custom stressed phonetics; synthesis, editing,
+phrase timing, equalization, level matching and MP3 encoding for the game.
+No changes to model weights. No endorsement implied.
+
+English speech
+Kokoro-82M v1.0 by hexgrad, af_heart preset, ONNX packaging by
+onnx-community (Apache 2.0). Custom phonetics, timing and mastering.
+https://huggingface.co/hexgrad/Kokoro-82M
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+https://www.apache.org/licenses/LICENSE-2.0
