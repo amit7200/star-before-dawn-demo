@@ -4,8 +4,10 @@ All music, effects and speech were rendered locally for this game. This
 folder contains finished audio, not models, voice samples or software.
 
 Music
-Original instrumental generated with ACE-Step 1.5 Turbo (ACE-Step team;
-Comfy-Org AIO checkpoint), then arranged as an 18-bar loop and mastered.
+Original instrumentals generated with ACE-Step 1.5 Turbo (ACE-Step team;
+Comfy-Org AIO checkpoint). Chapter 1 (music.mp3) is arranged as an 18-bar
+loop; Chapter 2 (music2.mp3) is a separate 16-bar take, looped with a
+crossfade and level-matched. Both were mastered for the game.
 https://huggingface.co/ACE-Step/Ace-Step1.5
 https://huggingface.co/Comfy-Org/ACE-Step-1.5
 
@@ -19,7 +21,8 @@ https://huggingface.co/Comfy-Org/stable-audio-open-1.0/blob/main/LICENSE.md
 
 English speech
 Kokoro-82M v1.0 by hexgrad, af_heart preset, ONNX packaging by
-onnx-community (Apache 2.0). Original script; pronunciations derived from
+onnx-community (Apache 2.0). Original script for every chapter (Chapter 2
+clips use the c2- prefix); pronunciations derived from
 the CMU Pronouncing Dictionary (BSD-style licence) with custom phonetics,
 timing, level matching and MP3 encoding for the game.
 https://huggingface.co/hexgrad/Kokoro-82M
