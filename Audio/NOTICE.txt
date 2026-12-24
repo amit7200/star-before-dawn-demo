@@ -18,6 +18,9 @@ Generated takes were trimmed, filtered, retuned, layered and mastered; the
 game also replays some effects at different speeds (bells, switches, gusts).
 The giant's mumble, laugh, "ahh" and sneeze in Chapter 3 are Kokoro speech
 (below), pitched down and filtered rather than Stable Audio takes.
+Chapter 1's running water (water.mp3) is a Stable Audio Open take cut into a
+seamless crossfaded loop; the birdsong, bucket dunk and gear clatter
+(chirp.mp3, dunk.mp3, gears.mp3) are trimmed Stable Audio Open takes.
 This Stability AI Model is licensed under the Stability AI Community
 License, Copyright © Stability AI Ltd. All Rights Reserved.
 https://huggingface.co/Comfy-Org/stable-audio-open-1.0/blob/main/LICENSE.md
