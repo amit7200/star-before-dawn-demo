@@ -6,8 +6,9 @@ folder contains finished audio, not models, voice samples or software.
 Music
 Original instrumentals generated with ACE-Step 1.5 Turbo (ACE-Step team;
 Comfy-Org AIO checkpoint). Chapter 1 (music.mp3) is arranged as an 18-bar
-loop; Chapter 2 (music2.mp3) is a separate 16-bar take, looped with a
-crossfade and level-matched. Both were mastered for the game.
+loop; Chapters 2 and 3 (music2.mp3, music3.mp3) are separate 16-bar
+takes, looped with a crossfade and level-matched. All were mastered for
+the game.
 https://huggingface.co/ACE-Step/Ace-Step1.5
 https://huggingface.co/Comfy-Org/ACE-Step-1.5
 
@@ -15,6 +16,8 @@ Sound effects - Powered by Stability AI
 Stable Audio Open 1.0 by Stability AI, Comfy-Org checkpoint with T5-base.
 Generated takes were trimmed, filtered, retuned, layered and mastered; the
 game also replays some effects at different speeds (bells, switches, gusts).
+The giant's mumble, laugh, "ahh" and sneeze in Chapter 3 are Kokoro speech
+(below), pitched down and filtered rather than Stable Audio takes.
 This Stability AI Model is licensed under the Stability AI Community
 License, Copyright © Stability AI Ltd. All Rights Reserved.
 https://huggingface.co/Comfy-Org/stable-audio-open-1.0/blob/main/LICENSE.md
@@ -22,7 +25,8 @@ https://huggingface.co/Comfy-Org/stable-audio-open-1.0/blob/main/LICENSE.md
 English speech
 Kokoro-82M v1.0 by hexgrad, af_heart preset, ONNX packaging by
 onnx-community (Apache 2.0). Original script for every chapter (Chapter 2
-clips use the c2- prefix); pronunciations derived from
+and 3 clips use the c2- and c3- prefixes; the giant Grumble is the same
+preset slowed and pitched down); pronunciations derived from
 the CMU Pronouncing Dictionary (BSD-style licence) with custom phonetics,
 timing, level matching and MP3 encoding for the game.
 https://huggingface.co/hexgrad/Kokoro-82M
